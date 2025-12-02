@@ -24,7 +24,7 @@ function LoadingScreen({ onComplete }) {
       <div className="mb-4 text-4xl font-mono font-bold">
         {text} <span className="animate-blink ml-1"> | </span>
       </div>
-      <div className="w-[200px] h-0.5 bg-gray-800 rounded relative overflow-hidden">
+      <div className="w-[200px] h-[2px] bg-gray-800 rounded relative overflow-hidden">
         <div className="w-[40%] h-full bg-red-600 shadow-[0_0_15px_gray] animate-loading-bar"></div>
       </div>
     </div>

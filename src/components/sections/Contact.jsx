@@ -25,9 +25,9 @@ export default function Contact() {
   };
 
   return (
-    <section className="min-h-screen flex justify-center items-center py-20">
+    <section className="min-h-screen flex justify-center items-center relative">
       <RevealOnScroll>
-        <div className="px-5 w-150">
+        <div className="px-4 w-full min-w-[300px] md:w-[500px] sm:w-2/3 p-6">
           <h2 className="text-3xl text-center font-bold  bg-linear-to-r from-orange-600 to-amber-300 bg-clip-text text-transparent">
             Get In Touch
           </h2>
